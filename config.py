@@ -1,6 +1,6 @@
 import os
 
-APP_DIR = os.path.dirname(os.path.abspath(_file_))
+APP_DIR = os.path.dirname(os.path.abspath(__file__))
 INDEX_PATH = os.path.join(APP_DIR, "vector_store", "index.faiss")
 CHUNKS_PATH = os.path.join(APP_DIR, "vector_store", "chunks.json")
 
